@@ -1,20 +1,20 @@
 {
-  "name": "pytest_dependency",
-  "package": "pytest-dependency",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_dependency — مكتبة pytest_dependency للغة APL للغة APL",
-  "description": "مكتبة pytest_dependency للغة APL. كلمات عربية للغة APL تلف حزمة pytest_dependency.",
-  "entry": "pytest_dependency_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-dependency"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_dependency"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_dependency"
+ "name": "pytest_dependency",
+ "package": "pytest-dependency",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_dependency للغة APL",
+ "description": "مكتبة pytest_dependency للغة APL. كلمات عربية للغة APL تلف حزمة pytest_dependency.",
+ "entry": "pytest_dependency_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-dependency"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_dependency"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_dependency"
 }
